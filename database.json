@@ -1,0 +1,39 @@
+{
+    "students": [
+        {
+            "name": "Amit Bishnoi",
+            "roll_number": "0005",
+            "department": "AIML",
+            "password": "12345",
+            "subjects": [
+                "OOP's",
+                "OS",
+                "DSA",
+                "NLA"
+            ],
+            "subject_marks": {
+                "OOP's": {
+                    "mst": 20,
+                    "lab_eval": 25,
+                    "est": null
+                },
+                "OS": {
+                    "mst": 20,
+                    "lab_eval": 25,
+                    "est": null
+                },
+                "DSA": {
+                    "mst": 20,
+                    "lab_eval": 25,
+                    "est": null
+                },
+                "NLA": {
+                    "mst": 20.0,
+                    "lab_eval": 25.0,
+                    "est": 32.0
+                }
+            },
+            "show_grade": false
+        }
+    ]
+}
