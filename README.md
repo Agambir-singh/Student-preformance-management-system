@@ -155,32 +155,3 @@ Teacher Dashboard → Edit Marks
 
 Teacher Dashboard → Toggle Grade
 
----
-
-# 📚 Viva Questions & Answers
-
-### **Q1. What OOP concepts did you use?**
-
-I used all four pillars: inheritance, encapsulation, abstraction, and polymorphism.
-
-### **Q2. How is inheritance implemented?**
-
-`Student` and `Teacher` inherit from the base class `User`.
-
-### **Q3. What is encapsulation? How is it used here?**
-
-Passwords are stored as protected attributes and can only be changed via methods.
-
-### **Q4. What is polymorphism in your project?**
-
-`get_details()` method behaves differently for Student and Teacher.
-
-### **Q5. What does abstraction mean?**
-
-Complex operations (login, file storage, marks update) are hidden in manager classes.
-
-### **Q6. Why did you use Tkinter?**
-
-It is a built-in Python GUI library — simple, reliable, and perfect for small projects.
-
----
